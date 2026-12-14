@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Vietnam Motorbike Trip | Ethan Nielsen</title>
+  <link rel="stylesheet" href="scratch.css">
+  <!-- Tableau embedding script -->
+  <script type="module" src="https://public.tableau.com/javascripts/api/tableau.embedding.3.latest.min.js"></script>
+</head>
+<body>
+
+  <div id="top" class="topbar">
+    <span class="brand">Ethan Nielsen</span>
+    <nav class="toplinks">
+      <a href="index.html">Home / Resume</a>
+      <a href="khmer.html">Khmer Quiz</a>
+      <a href="#route">Route</a>
+      <a href="#video">Video</a>
+      <a href="#data">Tableau</a>
+    </nav>
+  </div>
+
+  <div class="hero">
+    <img src="images/karst-road.svg" alt="Drawing of mountains and a road in northern Vietnam">
+    <div class="hero-text">
+      <h1>My Vietnam Motorbike Trip</h1>
+      <p>300+ miles on motorbikes through northern Vietnam</p>
+    </div>
+  </div>
+
+  <div class="page">
+
+    <div class="card intro">
+      <h2>About the trip</h2>
+      <p>This summer I planned a <span class="highlight">22-day</span> backpacking trip across Southeast Asia with 5 of my friends. The best part was renting motorbikes and riding the Cao Bang loop in northern Vietnam. It was over 300 miles of mountains, rice fields, waterfalls, and tiny villages near the China border.</p>
+      <p>Jump to: <a href="#route">the route</a>, <a href="#tips">my tips</a>, <a href="#video">a video</a>, or <a href="#data">the Tableau graph</a>.</p>
+    </div>
+
+    <div class="two-col">
+      <div id="route" class="card col-main">
+        <h2>Our route</h2>
+        <ol class="days">
+          <li><strong>Cao Bang City to Pac Bo</strong>
+            <ul>
+              <li>Rented the bikes and tied our bags on</li>
+              <li>First switchbacks up the mountains</li>
+              <li>Pac Bo cave and the really green river</li>
+            </ul>
+          </li>
+          <li><strong>Pac Bo to the mountain passes</strong>
+            <ul>
+              <li>The biggest climbs and the best views</li>
+              <li>Stopped for phở in little villages</li>
+            </ul>
+          </li>
+          <li><strong>The passes to Ban Gioc</strong>
+            <ul>
+              <li>Ban Gioc Waterfall right on the China border</li>
+              <li>Nguom Ngao Cave</li>
+              <li>Stayed at a homestay with a local family</li>
+            </ul>
+          </li>
+          <li><strong>Back to Cao Bang City</strong>
+            <ul>
+              <li>Rice fields and quiet back roads</li>
+              <li>Returned the bikes</li>
+            </ul>
+          </li>
+        </ol>
+      </div>
+
+      <div class="card col-side">
+        <h2>Map</h2>
+        <img class="map" src="images/loop-map.svg" alt="Simple map of the Cao Bang loop">
+        <p class="caption">I drew this map. It's not to scale.</p>
+      </div>
+    </div>
+
+    <div id="tips" class="card">
+      <h2>My tips if you go</h2>
+      <ul class="tips">
+        <li><span class="label">Money:</span> It's really cheap. Bikes, homestays, and food don't cost much at all.</li>
+        <li><span class="label">Weather:</span> Watch out for rain. Wet mountain roads are sketchy.</li>
+        <li><span class="label">Safety:</span> Get a good helmet, go your own speed, and don't ride at night.</li>
+        <li><span class="label">Packing:</span> Just bring one small bag. Leave the rest at your hostel.</li>
+      </ul>
+    </div>
+
+    <div id="video" class="card">
+      <h2>Video</h2>
+      <p>This video from Vietnam Coracle shows what riding up there is like.</p>
+      <div class="video-wrap">
+        <iframe src="https://www.youtube.com/embed/Osy7Nu7g3_I" title="The Northeast Motorbike Loop, Vietnam" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+    </div>
+
+    <div id="data" class="card">
+      <h2>Tableau graph</h2>
+      <p>Here's a live Tableau dashboard from Tableau Public. You can click on it and filter stuff.</p>
+      <div class="tableau-wrap">
+        <tableau-viz id="tableauViz"
+          src="https://public.tableau.com/views/Superstore_embedded_800x800/Overview"
+          width="100%" height="820" toolbar="bottom" hide-tabs>
+        </tableau-viz>
+      </div>
+    </div>
+
+    <div class="card next">
+      <h2>What's next</h2>
+      <p>Next summer my friends and I want to go to Mongolia or Kyrgyzstan. Also, I served my mission in Cambodia, so I made a <a href="khmer.html">Khmer quiz game</a>. Go see how many phrases you can get!</p>
+    </div>
+
+  </div>
+
+  <div class="footer">
+    <a href="#top">Back to top &uarr;</a>
+    <span>·</span>
+    <a href="index.html">Home / Resume</a>
+    <span>·</span>
+    <a href="khmer.html">Khmer Quiz</a>
+  </div>
+
+</body>
+</html>

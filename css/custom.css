@@ -1,0 +1,67 @@
+/* ===== Custom CSS 1: my overrides for the Start Bootstrap "Resume" theme ===== */
+
+/* Swap the theme's orange for BYU navy */
+:root {
+  --bs-primary: #002E5D;
+  --bs-primary-rgb: 0, 46, 93;
+}
+.bg-primary { background-color: #002E5D !important; }
+.text-primary { color: #0a5bb0 !important; }
+a { color: #0a5bb0; }
+a:hover { color: #002E5D; }
+
+.social-icons .social-icon { background-color: #002E5D; }
+.social-icons .social-icon:hover { background-color: #0a5bb0; }
+.dev-icons .list-inline-item:hover { color: #0a5bb0; }
+
+/* Highlight the game link in the side nav */
+#sideNav .nav-link-app {
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 6px;
+  margin-top: 0.5rem;
+  padding-left: 0.75rem;
+  padding-right: 0.75rem;
+}
+
+/* Core values chips */
+.values-strip { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.value-chip {
+  background: #eef3f9;
+  color: #002E5D;
+  border-radius: 999px;
+  padding: 0.35rem 0.9rem;
+  font-size: 0.95rem;
+}
+.value-chip strong { font-size: 1.1rem; }
+
+/* Resume bullets */
+.resume-bullets { padding-left: 1.1rem; margin-bottom: 0; }
+.resume-bullets li { margin-bottom: 0.35rem; }
+
+/* Interest link card */
+.interest-cards { display: flex; flex-wrap: wrap; gap: 1rem; }
+.interest-card {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  padding: 1rem 1.25rem;
+  border: 1px solid #d8e1ec;
+  border-radius: 10px;
+  color: #343a40;
+  text-decoration: none;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+.interest-card i { font-size: 1.8rem; color: #002E5D; }
+.interest-card:hover { box-shadow: 0 6px 18px rgba(0, 46, 93, 0.15); transform: translateY(-2px); color: #343a40; }
+
+/* Footer */
+.site-footer {
+  text-align: center;
+  color: #6c757d;
+  font-size: 0.85rem;
+  padding: 1.5rem 0;
+  border-top: 1px solid #dee2e6;
+}
+@media (min-width: 992px) {
+  .site-footer { padding-left: 17rem; }
+}

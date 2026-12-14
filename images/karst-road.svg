@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500" role="img" aria-label="Illustration of limestone karst mountains and a winding road">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6c48a"/>
+      <stop offset="0.55" stop-color="#f3e3c3"/>
+      <stop offset="1" stop-color="#e8efd8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="500" fill="url(#sky)"/>
+  <circle cx="900" cy="140" r="60" fill="#fbe3b0"/>
+  <!-- far karst peaks -->
+  <path d="M0 330 Q40 180 90 300 Q120 150 170 290 Q210 120 260 300 Q300 200 350 310 Q390 140 440 300 Q480 210 520 320 Q560 130 610 300 Q650 190 700 310 Q740 150 790 300 Q830 220 870 320 Q920 140 970 300 Q1010 200 1060 310 Q1100 160 1150 300 Q1180 230 1200 320 L1200 500 L0 500 Z" fill="#9fb59a" opacity="0.8"/>
+  <!-- near karst peaks -->
+  <path d="M0 380 Q60 230 120 370 Q170 250 230 380 Q290 210 350 375 Q410 280 470 390 Q540 240 600 380 Q660 270 720 395 Q790 230 850 380 Q910 280 980 390 Q1040 240 1100 380 Q1150 290 1200 385 L1200 500 L0 500 Z" fill="#5f8a5c"/>
+  <!-- rice fields -->
+  <rect y="410" width="1200" height="90" fill="#8fbf4a"/>
+  <path d="M0 430 H1200 M0 452 H1200 M0 476 H1200" stroke="#b9dc6e" stroke-width="3"/>
+  <!-- winding road -->
+  <path d="M-20 500 C200 470 260 440 420 445 S700 470 820 440 S1050 405 1220 415" fill="none" stroke="#5b5145" stroke-width="22" stroke-linecap="round"/>
+  <path d="M-20 500 C200 470 260 440 420 445 S700 470 820 440 S1050 405 1220 415" fill="none" stroke="#f5f0e1" stroke-width="2.5" stroke-dasharray="16 14"/>
+  <!-- motorbike -->
+  <g transform="translate(560 432)">
+    <circle cx="0" cy="18" r="9" fill="#222"/>
+    <circle cx="34" cy="18" r="9" fill="#222"/>
+    <path d="M0 18 L14 4 L30 4 L34 18" stroke="#c0392b" stroke-width="5" fill="none" stroke-linejoin="round"/>
+    <circle cx="20" cy="-10" r="7" fill="#c0392b"/>
+    <path d="M18 -4 L14 6" stroke="#333" stroke-width="5"/>
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" width="600" height="420" role="img" aria-label="Schematic map of the Cao Bang motorbike loop">
+  <rect width="600" height="420" rx="18" fill="#fdf8ee"/>
+  <text x="30" y="44" font-family="Georgia, serif" font-size="24" fill="#2f4a3a" font-weight="700">The Cao Bang Loop (schematic, not to scale)</text>
+  <path d="M40 80 Q160 60 260 90 T560 70" fill="none" stroke="#c9b48a" stroke-width="2" stroke-dasharray="6 6"/>
+  <text x="440" y="66" font-family="Arial, sans-serif" font-size="13" fill="#8a7a5c">China border</text>
+  <path d="M150 320 C120 230 170 150 260 140 C350 130 470 140 500 210 C530 290 420 360 310 355 C230 350 175 360 150 320 Z" fill="none" stroke="#c0392b" stroke-width="6" stroke-linejoin="round"/>
+  <g font-family="Arial, sans-serif" font-size="15" fill="#1f3529">
+    <circle cx="150" cy="320" r="10" fill="#002E5D"/><text x="70" y="352">Cao Bang City</text>
+    <circle cx="200" cy="165" r="8" fill="#2f4a3a"/><text x="110" y="150">Pac Bo</text>
+    <circle cx="330" cy="135" r="8" fill="#2f4a3a"/><text x="300" y="120">Mountain passes</text>
+    <circle cx="495" cy="200" r="9" fill="#2f4a3a"/><text x="420" y="240">Ban Gioc Waterfall</text>
+    <circle cx="470" cy="180" r="7" fill="#2f4a3a"/><text x="478" y="172">Nguom Ngao Cave</text>
+    <circle cx="300" cy="355" r="8" fill="#2f4a3a"/><text x="250" y="390">Back roads &amp; villages</text>
+  </g>
+  <text x="560" y="400" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#8a7a5c">Illustration by Ethan Nielsen</text>
+</svg>

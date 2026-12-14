@@ -1,0 +1,212 @@
+/* ===== Custom CSS 2: written from scratch for scratch.html ===== */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #f4efe4;          /* custom background color */
+  color: #2b2b2b;                      /* font color */
+  font-family: Georgia, "Times New Roman", serif;   /* font family */
+  line-height: 1.6;
+}
+
+h1, h2 {
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  color: #2f4a3a;
+}
+
+a {
+  color: #a23b2a;
+}
+
+a:hover {
+  color: #2f4a3a;
+}
+
+/* ----- Top bar (div positioned with sticky) ----- */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 24px;
+  background-color: #2f4a3a;
+  font-family: "Trebuchet MS", Arial, sans-serif;
+}
+
+.brand {
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.toplinks a {
+  color: #f4efe4;
+  text-decoration: none;
+  margin-left: 18px;
+  font-size: 0.95rem;
+}
+
+.toplinks a:hover {
+  color: #f6c48a;
+}
+
+/* ----- Hero (text div positioned on top of the image) ----- */
+.hero {
+  position: relative;
+}
+
+.hero img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.hero-text {
+  position: absolute;
+  left: 5%;
+  top: 12%;
+  background-color: rgba(255, 255, 255, 0.85);
+  padding: 16px 24px;
+  border-radius: 10px;
+}
+
+.hero-text h1 {
+  margin: 0;
+  font-size: 2.2rem;
+}
+
+.hero-text p {
+  margin: 4px 0 0;
+  color: #555555;
+}
+
+/* ----- Page layout ----- */
+.page {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 24px 16px 40px;
+}
+
+.card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 20px 28px;
+  margin-bottom: 24px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+}
+
+.highlight {
+  background-color: #f6c48a;
+  padding: 0 4px;
+  border-radius: 3px;
+}
+
+/* Two divs side by side using flexbox */
+.two-col {
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+.col-main {
+  flex: 3;
+}
+
+.col-side {
+  flex: 2;
+}
+
+.map {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.caption {
+  font-size: 0.85rem;
+  color: #6b6b6b;
+  text-align: center;
+  margin-top: 4px;
+}
+
+/* ----- Lists ----- */
+.days > li {
+  margin-bottom: 12px;
+}
+
+.days ul {
+  list-style-type: square;
+  color: #4a4a4a;
+}
+
+.tips {
+  list-style: none;
+  padding-left: 0;
+}
+
+.tips li {
+  padding: 8px 0;
+  border-bottom: 1px dashed #ddd2bd;
+}
+
+.label {
+  font-weight: bold;
+  color: #a23b2a;
+}
+
+/* ----- Embeds ----- */
+.video-wrap {
+  position: relative;
+  padding-bottom: 56.25%;   /* keeps a 16:9 ratio */
+  height: 0;
+}
+
+.video-wrap iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 8px;
+}
+
+.tableau-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+/* ----- Footer ----- */
+.footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #2f4a3a;
+  color: #f4efe4;
+  font-family: "Trebuchet MS", Arial, sans-serif;
+}
+
+.footer a {
+  color: #f4efe4;
+  margin: 0 6px;
+}
+
+/* ----- Phones ----- */
+@media (max-width: 700px) {
+  .two-col {
+    flex-direction: column;
+  }
+  .hero-text {
+    position: static;
+    border-radius: 0;
+  }
+  .toplinks a {
+    margin-left: 0;
+    margin-right: 14px;
+  }
+}
